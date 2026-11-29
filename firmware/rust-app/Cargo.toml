@@ -1,0 +1,15 @@
+[package]
+name = "rv32i-mcu-app"
+version = "0.1.0"
+edition = "2021"
+description = "Bare-metal Rust application for RV32I AXI4-Lite MCU on Digilent Arty A7-35T"
+
+[profile.dev]
+opt-level = "s"
+debug = true
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"

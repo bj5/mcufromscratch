@@ -1,0 +1,24 @@
+# Local notes / user files to ignore
+init.md
+init,md
+
+# Vivado / xsim generated artifacts
+.Xil/
+-p/
+fpga/build/
+sim/build/
+xsim.dir/
+clockInfo.txt
+vivado_featurestore.json
+*.jou
+*.log
+*.pb
+*.str
+*.wdb
+
+# Rust / Cargo build outputs (keep prebuilt .mem files for out-of-the-box simulation & synthesis)
+firmware/*/target/
+
+# Python caches
+__pycache__/
+*.py[cod]

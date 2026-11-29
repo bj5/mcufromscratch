@@ -1,0 +1,14 @@
+[package]
+name = "rv32i-bootloader"
+version = "0.1.0"
+edition = "2021"
+description = "UART Bootloader residing in 4 KB BootROM (0x0001_0000)"
+
+[profile.dev]
+opt-level = "s"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
